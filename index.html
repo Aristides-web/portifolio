@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aristides Luiz dos Santos Neto</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="logo">Portifolio</a>
+            <nav class="nav" id="nav">
+                <a href="#projetos">Meus Projetos</a>
+                <a href="#sobre">Sobre Mim</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <h1>Olá, Aristides Luiz</h1>
+                    <p>Desenvolvedor Front-end</p>
+                    <a class="btn" href="#contato">Fale comigo</a>
+                </div>
+                <div class="hero-image">
+                    <img src="perfil1.jpeg" alt="Foto do desenvolvedor" />
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="projects container">
+            <h2> Projetos em destaque</h2>
+            <div class="project-list">
+                <article class="project-card">
+                    <img src="foto1.jpeg" alt="Projeto financeiro" />
+                    <div class="project-info">
+                        <h3>sem codigo no momento</h3>
+                        <p> em andamento</p>
+                        <div class="project-actions">
+                            <a href="#" target="_blank">🔗 Ver Projeto</a>
+                            <a href="#" target="_blank">🐙 Código</a>
+                        </div>
+                    </div>
+                </article>
+
+
+
+
+            </div>
+        </section>
+
+        <section id="sobre" class="about container">
+            <h2>Sobre Mim</h2>
+            <div class="about-grid">
+                <img class="about-photo" src="perfil1.jpeg" alt="Aristides" />
+                <div>
+                    <p>Me chamo Aristides Luiz dos Santos Neto, 26 anos, residente em Barro Duro – Piauí, sou um jovem
+                        dedicado ao crescimento pessoal e profissional. Vivo com minha mãe e iuma irmã, valorizando a
+                        família como base fundamental na minha trajetória.
+                        Atuo há quase seis anos como contratado na área de Vigilância Sanitária, onde desenvolvo meu
+                        trabalho com responsabilidade e compromisso com a saúde pública. Paralelamente, estou em
+                        formação acadêmica no curso de Tecnologia em Sistemas para Internet pela UESPI, buscando ampliar
+                        novas oportunidades e ingressar de forma efetiva na área tecnológica.
+                        No âmbito pessoal, aprecio momentos de convivência com amigos, especialmente em rodas de
+                        conversa sobre festas e jogos de futebol, valorizando a socialização e o lazer como parte
+                        importante do meu dia a dia.
+                        Movido por objetivos bem definidos, sonho em conquistar estabilidade profissional na cidade de
+                        Teresina, alcançando uma efetividade na área em que estou me formando e realizando grandes
+                        conquistas pessoais e profissionais.
+                        Guiado por minha filosofia de vida, acredito que cada obstáculo é parte do caminho para o
+                        sucesso, como expressa em sua frase:
+                        “Todo desafio é uma etapa alcançada para conquistar sonhos.”</p>
+                    <ul>
+                        <li> HTML, CSS, JS</li>
+                        <li></li>
+                        <li></li>
+                        <li></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contact container">
+            <h2>📬 Vamos conversar</h2>
+            <form id="contactForm" class="contact-form">
+                <label>
+                    Nome
+                    <input type="text" name="name" placeholder="Seu nome completo" required />
+                </label>
+                <label>
+                    Email
+                    <input type="email" name="email" placeholder="seuemail@exemplo.com" required />
+                </label>
+                <label>
+                    Mensagem
+                    <textarea name="message" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+                </label>
+                <button type="submit" class="btn">Enviar mensagem</button>
+                <p id="formStatus" class="form-status" aria-live="polite"></p>
+            </form>
+            <div class="contact-info">
+                <p>📧 <strong>E-mail:</strong> laristides744@gmail.com</p>
+                <p>🐙 <strong>GitHub:</strong> <a href="https://github.com/Aristides-web?tab=repositories" target="_blank">github.com/aristidesluiz</a></p>
+                <p>whatsapp-5586999110059</p>
+                <p>📱 <strong>WhatsApp direto:</strong>
+                    <a href="https://wa.me/5586999110059"
+                        target="_blank" class="whatsapp-link">
+                        💬 Enviar mensagem no WhatsApp
+                    </a>
+                </p>
+                <p style="font-size: 0.8rem; margin-top: 12px;">Clique no botão acima e fale diretamente comigo!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Aristides Luiz dos Santos Neto -Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
